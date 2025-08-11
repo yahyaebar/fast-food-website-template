@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FastBite - Delicious Fast Food</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Baloo 2', cursive;
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    nav {
+      background-color: #ff3c38;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo {
+      font-size: 1.8rem;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: opacity 0.2s;
+    }
+
+    nav ul li a:hover {
+      opacity: 0.8;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1606755962773-1adcf4d4b28f?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 2rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    .hero button {
+      padding: 0.8rem 1.6rem;
+      font-size: 1.2rem;
+      background-color: #ffce00;
+      border: none;
+      border-radius: 5px;
+      color: #333;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: #ffc107;
+    }
+
+    .menu-section {
+      padding: 4rem 2rem;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .menu-section h2 {
+      font-size: 2.5rem;
+      color: #ff3c38;
+      margin-bottom: 2rem;
+    }
+
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .menu-item {
+      background-color: #fff8e1;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+
+    .menu-item h3 {
+      font-size: 1.5rem;
+      color: #333;
+      margin-bottom: 0.5rem;
+    }
+
+    .menu-item p {
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero p {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">FastBite</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Menu</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h1>Delicious. Fast. Fun.</h1>
+    <p>Serving your favorite comfort food hot and fresh!</p>
+    <button>Order Now</button>
+  </section>
+
+  <section class="menu-section">
+    <h2>Our Favorites</h2>
+    <div class="menu-items">
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Burger">
+        <h3>Cheesy Burger</h3>
+        <p>Juicy grilled beef patty with cheese and fresh toppings.</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1601924582975-df1b5f3f77c8?auto=format&fit=crop&w=800&q=80" alt="Fries">
+        <h3>Golden Fries</h3>
+        <p>Crispy, golden and perfectly salted French fries.</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=800&q=80" alt="Shake">
+        <h3>Chocolate Shake</h3>
+        <p>Thick and creamy with real chocolate and ice cream.</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1603052875214-d7d57e5d3d2f?auto=format&fit=crop&w=800&q=80" alt="Wrap">
+        <h3>Chicken Wrap</h3>
+        <p>Grilled chicken, veggies, and sauce wrapped to go!</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
